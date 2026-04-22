@@ -1,0 +1,14 @@
+name: hail_env
+channels:
+  - biobuilds
+  - conda-forge
+dependencies:
+  - python=3.9
+  - libpq-devel
+  - pip
+  - pip:
+      - git+https://github.com/broadinstitute/gnomad_methods@main
+      - networkx
+      - scikit-learn
+      - scipy
+      - hail
